@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #e6d8a8;
+    color: #222;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+hr {
+    margin: 0 50px;
+}
+
+/* HOME */
+.home {
+    display: flex;
+    padding: 50px;
+    gap: 40px;
+}
+
+.home .left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.home .left h1 {
+    font-size: 70px;
+    text-align: center;
+    width: 100%;
+}
+
+.home img {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.right img {
+    width: 300px;
+}
+
+.right h2 {
+    margin-top: 20px;
+}
+
+.right p {
+    line-height: 1.6;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    padding: 50px;
+    gap: 40px;
+}
+
+.about img {
+    width: 300px;
+}
+
+.about .text {
+    max-width: 700px;
+    line-height: 1.7;
+}
+
+/* ROLE */
+.role {
+    display: flex;
+    padding: 50px;
+    gap: 50px;
+}
+
+.images {
+    display: flex;
+    flex-direction: column; /* ini bagi jadi atas bawah */
+}
+
+.images img {
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.content ul {
+    line-height: 1.8;
+}
